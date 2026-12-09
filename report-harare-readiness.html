@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harare Business Readiness Tool — Retela</title>
+<meta name="description" content="A live model for Harare operators: five inputs, eight KPIs and three scenarios that show whether a business is ready for the next 12 months.">
+<meta name="theme-color" content="#07080A">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Harare Business Readiness Tool">
+<meta property="og:description" content="Five inputs. Eight KPIs. Three scenarios. Find out what your business can survive — and what it needs next.">
+<meta property="og:image" content="assets/img/og-image.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="alternate icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/reports.css">
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="rprog" aria-hidden="true"></div>
+
+<header class="site-head" id="head">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="Retela Strategic Intelligence — home">
+      <img class="bm" src="assets/img/logo-mark.png" alt="">
+      <span class="bt"><b>Retela</b><span>Strategic Intelligence</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="reports.html" class="is-active">Reports</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-right">
+      <span class="status"><i></i>Harare <span data-clock>—</span></span>
+      <a class="btn head-cta" href="mailto:retelazw@gmail.com?subject=Harare%20readiness%20brief">Get in touch <span class="ar">↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mNav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="m-nav" id="mNav">
+  <div class="m-links">
+    <a class="m-link" href="index.html">Home <i>01</i></a>
+    <a class="m-link" href="about.html">About <i>02</i></a>
+    <a class="m-link" href="reports.html">Reports <i>03</i></a>
+    <a class="m-link" href="contact.html">Contact <i>04</i></a>
+    <a class="m-link" href="report-dsiir.html">Q1 2026 dashboard <i>↗</i></a>
+    <a class="m-link" href="report-harare-6-scenes.html">Harare in 6 scenes <i>↗</i></a>
+  </div>
+  <div class="m-foot">
+    <a class="btn" href="mailto:retelazw@gmail.com?subject=Commission%20a%20brief" style="width:100%">Start the conversation <span class="ar">↗</span></a>
+    <span class="mono">Harare · Zimbabwe · retelazw@gmail.com</span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="phero">
+    <div class="wrap">
+      <div class="phero-copy">
+        <a class="backlink" href="reports.html"><span class="ar">←</span> Back to intelligence reports</a>
+        <span class="eyebrow" style="margin-top:16px">Harare field tool · 2026</span>
+        <h1>Is your business<br><em>ready?</em></h1>
+        <p class="lead">Five inputs. Eight measures. Three scenarios. A live model of whether a Harare business can survive the next 12 months and what it needs to do next.</p>
+        <div class="phero-meta">
+          <span class="pmeta"><b>3</b> business types</span>
+          <span class="pmeta"><b>8</b> KPIs</span>
+          <span class="pmeta"><b>3</b> scenarios</span>
+          <span class="pmeta"><b>60s</b> tour</span>
+        </div>
+        <div class="phero-actions">
+          <a class="btn gold" href="#model" data-magnet>Run the model <span class="ar">→</span></a>
+          <button class="btn ghost" type="button" id="tourStartHero" data-magnet>Take the tour</button>
+        </div>
+      </div>
+     <div class="orbit" aria-label="The Retela emblem at the centre of eight intelligence domains, each orbiting like a planet">
+        <canvas class="orbit-stars" id="stars" aria-hidden="true"></canvas>
+        <div class="orbit-halo" aria-hidden="true"></div>
+        <div class="orbit-scene" aria-hidden="true">
+          <div class="ring r1" style="--size:84%;--flat:64deg;--tilt:-18deg;--dur:38s">
+            <div class="spin">
+              <div class="slot" style="--a:8deg"><span class="planet" style="--pc:#137281;--pg:rgba(19,114,129,.55);--ps:12px"></span></div>
+              <div class="slot" style="--a:136deg"><span class="planet" style="--pc:#F2B92B;--pg:rgba(242,185,43,.5);--ps:10px"></span></div>
+              <div class="slot" style="--a:252deg"><span class="planet" style="--pc:#C6305A;--pg:rgba(198,48,90,.5);--ps:11px"></span></div>
+            </div>
+          </div>
+          <div class="ring r2 rev" style="--size:106%;--flat:69deg;--tilt:-18deg;--dur:58s">
+            <div class="spin">
+              <div class="slot" style="--a:34deg"><span class="planet" style="--pc:#0FA3A3;--pg:rgba(15,163,163,.55);--ps:13px"></span></div>
+              <div class="slot" style="--a:168deg"><span class="planet" style="--pc:#EE7B1E;--pg:rgba(238,123,30,.5);--ps:9px"></span></div>
+              <div class="slot" style="--a:296deg"><span class="planet" style="--pc:#7A2340;--pg:rgba(122,35,64,.7);--ps:10px"></span></div>
+            </div>
+          </div>
+          <div class="ring r3" style="--size:128%;--flat:74deg;--tilt:-18deg;--dur:84s">
+            <div class="spin">
+              <div class="slot" style="--a:78deg"><span class="planet" style="--pc:#6FB43F;--pg:rgba(111,180,63,.5);--ps:12px"></span></div>
+              <div class="slot" style="--a:222deg"><span class="planet" style="--pc:#F8CF6A;--pg:rgba(248,207,106,.45);--ps:9px"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-core">
+          <img src="assets/img/logo-mark.png" alt="The Retela aperture emblem">
+        </div>
+        <span class="orbit-tag t1">IN <b>44</b> ANALYSES</span>
+        <span class="orbit-tag t2">OUT <b>01</b> DECISION</span>
+        <span class="orbit-tag t3">HORIZON <b>12–36</b> MO</span>
+        <span class="orbit-tag t4">SOURCE <b>100%</b> PUBLIC</span>
+        <a class="scroll-pill" href="#system" aria-label="Scroll to the premise"><span>↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="subbar">
+    <div class="sb-in">
+      <span class="sb-label">Readiness model</span>
+      <a class="sb-link on" href="#model" data-spy="model">The model</a>
+      <a class="sb-link" href="#how" data-spy="how">How to read it</a>
+      <a class="sb-link" href="#next" data-spy="next">Next step</a>
+      <button class="sb-link" type="button" id="tourStartSub">Tour</button>
+      <a class="sb-back" href="reports.html" aria-label="Back to intelligence reports">← <span class="sb-t">Reports</span></a>
+    </div>
+  </div>
+
+  <!-- MODEL -->
+  <section class="psec-sm" id="model">
+    <div class="wrap">
+
+      <div class="dbanner" data-reveal>
+        <div class="db-l"><i></i><span><b>Live model.</b> Nothing is sent anywhere, every number is calculated in your browser.</span></div>
+        <div class="db-r">
+          <button type="button" id="tourStart">Take the 60-second tour</button>
+          <button type="button" id="dlCsv">Download numbers</button>
+          <button type="button" id="resetBtn">Reset</button>
+        </div>
+      </div>
+
+      <div class="dash" data-reveal>
+        <!-- CONTROLS -->
+        <aside class="ctrl" aria-label="Model inputs">
+          <div class="ctrl-head"><h3>Your inputs</h3><span>USD · monthly</span></div>
+
+          <div class="ctrl-live" aria-live="polite">
+            <div><span>Operating profit</span><b id="liveOp">—</b></div>
+            <div><span>Resilience</span><b id="liveScore">—</b></div>
+            <a href="#kpis">All 8 ↓</a>
+          </div>
+
+          <div class="cfield" data-tour="type">
+            <span class="clabel">Business type</span>
+            <div class="seg" id="typeSeg">
+              <button type="button" class="on" data-type="retail">Retail</button>
+              <button type="button" data-type="services">Services</button>
+              <button type="button" data-type="manufacturing">Making</button>
+            </div>
+          </div>
+
+          <div data-tour="inputs">
+            <div class="cfield">
+              <label for="capital">Startup capital <output id="capitalOut">$25,000</output></label>
+              <input type="range" id="capital" min="5000" max="200000" step="1000" value="25000" aria-describedby="capitalHint">
+              <div class="ex-row" id="capitalHint"><button type="button" data-set="capital" data-val="8000">Small: $8k</button><button type="button" data-set="capital" data-val="25000">Typical: $25k</button><button type="button" data-set="capital" data-val="75000">Funded: $75k</button></div>
+            </div>
+            <div class="cfield">
+              <label for="revenue">Monthly revenue <output id="revenueOut">$22,000</output></label>
+              <input type="range" id="revenue" min="1000" max="100000" step="500" value="22000">
+              <div class="ex-row"><button type="button" data-set="revenue" data-val="6000">$6k</button><button type="button" data-set="revenue" data-val="22000">$22k</button><button type="button" data-set="revenue" data-val="60000">$60k</button></div>
+            </div>
+            <div class="cfield">
+              <label for="margin">Gross margin <output id="marginOut">30%</output></label>
+              <input type="range" id="margin" min="5" max="60" step="1" value="30">
+              <div class="ex-row"><button type="button" data-set="margin" data-val="18">Thin: 18%</button><button type="button" data-set="margin" data-val="30">30%</button><button type="button" data-set="margin" data-val="45">Strong: 45%</button></div>
+            </div>
+            <div class="cfield">
+              <label for="fixed">Monthly fixed costs <output id="fixedOut">$5,200</output></label>
+              <input type="range" id="fixed" min="500" max="50000" step="100" value="5200">
+              <div class="ex-row"><button type="button" data-set="fixed" data-val="2500">Lean: $2.5k</button><button type="button" data-set="fixed" data-val="12000">Heavy: $12k</button></div>
+            </div>
+            <div class="cfield">
+              <label for="growth">Annual growth <output id="growthOut">12%</output></label>
+              <input type="range" id="growth" min="-10" max="40" step="1" value="12">
+              <div class="ex-row"><button type="button" data-set="growth" data-val="0">Flat</button><button type="button" data-set="growth" data-val="12">12%</button><button type="button" data-set="growth" data-val="30">30%</button></div>
+            </div>
+          </div>
+
+          <div class="cfield" data-tour="scenario" style="border-top:1px solid var(--line-soft)">
+            <span class="clabel">Scenario <output id="scenOut">Base</output></span>
+            <div class="seg" id="scenSeg">
+              <button type="button" class="on" data-sc="base" data-scen="base">Base</button>
+              <button type="button" data-sc="down" data-scen="down">Downside</button>
+              <button type="button" data-sc="up" data-scen="up">Upside</button>
+            </div>
+          </div>
+
+          <div class="ctrl-foot">
+            <p>Estimates only. A model is a conversation starter, not an audit.</p>
+            <button class="btn gold sm" type="button" id="askBtn" data-magnet>Discuss these numbers <span class="ar">↗</span></button>
+          </div>
+        </aside>
+
+        <!-- RESULTS -->
+        <div class="results">
+          <div class="kpi-grid" data-tour="kpis" id="kpis">
+            <div class="kpi" id="k-gp"><div class="kl"><span>Gross profit / mo</span></div><span class="kv">—</span><span class="kc">Revenue − direct cost</span></div>
+            <div class="kpi" id="k-op"><div class="kl"><span>Operating profit / mo</span></div><span class="kv">—</span><span class="kc">After fixed costs</span></div>
+            <div class="kpi" id="k-nm"><div class="kl"><span>Net margin</span></div><span class="kv">—</span><span class="kc">Operating profit ÷ revenue</span></div>
+            <div class="kpi" id="k-be"><div class="kl"><span>Break-even revenue</span></div><span class="kv">—</span><span class="kc">Monthly sales needed</span></div>
+            <div class="kpi" id="k-run"><div class="kl"><span>Runway</span><button type="button" data-term="runway" aria-label="What is runway?">?</button></div><span class="kv">—</span><span class="kc">Months of cash left</span></div>
+            <div class="kpi" id="k-cc"><div class="kl"><span>Cash cycle</span><button type="button" data-term="cashcycle" aria-label="What is the cash cycle?">?</button></div><span class="kv">—</span><span class="kc">Days, cash out to cash in</span></div>
+            <div class="kpi" id="k-roc"><div class="kl"><span>Return on capital</span><button type="button" data-term="roc" aria-label="What is return on capital?">?</button></div><span class="kv">—</span><span class="kc">Annual profit ÷ capital</span></div>
+            <div class="kpi" id="k-res"><div class="kl"><span>Resilience score</span><button type="button" data-term="resilience" aria-label="What is the resilience score?">?</button></div><span class="kv">—</span><span class="kc">0–100 composite</span></div>
+          </div>
+
+          <div class="chart-card" data-tour="chart">
+            <div class="chart-head">
+              <div>
+                <h3>12-month cash projection</h3>
+                <p>Starting cash plus monthly operating profit, with revenue compounding at your growth rate.</p>
+              </div>
+              <div class="legend">
+                <span><i style="background:#E8A21A"></i>Base</span>
+                <span><i style="background:#E2604A"></i>Downside</span>
+                <span><i style="background:#2FB6A8"></i>Upside</span>
+              </div>
+            </div>
+            <div class="chart-wrap"><svg id="cashChart" viewBox="0 0 640 240" role="img" aria-label="Twelve-month cash projection under three scenarios"></svg></div>
+          </div>
+
+          <div class="verdict" data-tour="verdict">
+            <span class="vk">The verdict · <span id="vScen">Base case</span></span>
+            <p id="vText">—</p>
+            <div class="vs">
+              <span>Break-even cover<b id="vCover">—</b></span>
+              <span>Annual operating profit<b id="vAnnual">—</b></span>
+              <span>Binding constraint<b id="vConstraint">—</b></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- sensitivity -->
+      <div class="pack-grid" data-tour="actions">
+        <div class="pack">
+          <span class="eyebrow">Sensitivity · three levers</span>
+          <h3>What would change the answer?</h3>
+          <div class="gloss-list" style="margin-top:2px">
+            <details open><summary>Margin +5 points <span id="sensMargin">—</span></summary><p>Price, mix or sourcing. The fastest route to operating profit, if the market bears it.</p></details>
+            <details><summary>Revenue +10% <span id="sensRevenue">—</span></summary><p>Volume, frequency or a new channel. Usually slower and more expensive than margin.</p></details>
+            <details><summary>Fixed costs −10% <span id="sensFixed">—</span></summary><p>Space, headcount or subscriptions. The lever that buys runway when revenue is uncertain.</p></details>
+          </div>
+        </div>
+        <div class="pack">
+          <span class="eyebrow">Glossary · 13 terms</span>
+          <h3>No jargon without a definition.</h3>
+          <p>Every measure in this tool has a plain-language definition, so the numbers can be argued with, not just believed.</p>
+          <button class="btn ghost sm" type="button" id="glossOpen" data-magnet>Open the glossary <span class="ar">→</span></button>
+        </div>
+      </div>
+
+      <p class="fine">Model assumptions: operating profit before tax, financing and depreciation; growth applied monthly; scenario multipliers applied to revenue, margin and fixed costs. Cash cycle by type: retail 45 days, services 30, manufacturing 75, adjusted ±12 days by scenario. This tool is illustrative and does not constitute financial advice.</p>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="psec" id="how">
+    <div class="wrap">
+      <div class="phead phead-row">
+        <div>
+          <span class="eyebrow" data-reveal>How to read it</span>
+          <h2 data-reveal>Three questions.<br><em>In this order.</em></h2>
+        </div>
+        <p data-reveal style="max-width:38ch">Most operators start with growth. The model starts with survival, then asks what growth is worth.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step" data-reveal><span class="sn">01</span><h3>Can it pay its way?</h3><p>Gross profit against fixed costs. If operating profit is negative, nothing else matters until the model is fixed.</p></article>
+        <article class="step" data-reveal style="--i:1"><span class="sn">02</span><h3>How long have you got?</h3><p>Runway turns the profit question into a deadline. A business with 4 months of cash has different options from one with 18.</p></article>
+        <article class="step" data-reveal style="--i:2"><span class="sn">03</span><h3>What is the downside worth?</h3><p>The Downside scenario is not pessimism. It is the price of being wrong and the case for acting before you have to.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT -->
+  <section class="psec-sm" id="next">
+    <div class="wrap">
+      <div class="pack-grid" style="margin-top:0">
+        <div class="pack" data-reveal>
+          <span class="eyebrow">Use it well</span>
+          <h3>Take the numbers with you.</h3>
+          <p>Download the current model as a CSV, or print this page as a one-page summary for your next management meeting.</p>
+          <button class="btn ghost sm" type="button" id="dlCsv2" data-magnet>Download CSV <span class="ar">↓</span></button>
+        </div>
+        <div class="pack" data-reveal style="background:linear-gradient(150deg,rgba(242,185,43,.1),transparent 70%);border-color:rgba(242,185,43,.3)">
+          <span class="eyebrow">Go deeper</span>
+          <h3>Have this modelled for your business.</h3>
+          <p>We take your real cost base, cash cycle and market, then build the 12-month model with scenarios, triggers and a decision calendar.</p>
+          <a class="btn gold sm" href="mailto:retelazw@gmail.com?subject=Harare%20readiness%20model%20for%20my%20business" data-magnet>Commission the model <span class="ar">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="page-nav">
+      <a class="pn prev" href="report-dsiir.html"><span class="ar">←</span><span><small>Previous report</small><b>Q1 2026 DSIIR</b></span></a>
+      <a class="pn next" href="report-harare-6-scenes.html"><span><small>Next report</small><b>Harare in 6 scenes</b></span><span class="ar">→</span></a>
+    </div>
+  </div>
+
+  <section class="cta" data-theme="dark" style="padding-top:0">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="wrap cta-inner">
+      <span class="eyebrow" style="justify-content:center" data-reveal>Next move</span>
+      <h2 class="display" data-reveal>
+        <span class="line-mask"><span>Readiness is not a score.</span></span>
+        <span class="line-mask"><span><em class="grad">It is a set of choices.</em></span></span>
+      </h2>
+      <p data-reveal>Bring us the real numbers. We will bring the model, the scenarios and the decision calendar.</p>
+      <div class="cta-btns" data-reveal>
+        <a class="btn gold" href="mailto:retelazw@gmail.com?subject=Harare%20readiness%20brief" data-magnet>Start the conversation <span class="ar">↗</span></a>
+        <a class="btn ghost" href="reports.html" data-magnet>All reports</a>
+      </div>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <div class="fb-logo"><img src="assets/img/logo-mark.png" alt=""><b>Retela Strategic Intelligence</b></div>
+            <p>Decisions that win.</p>
+          </div>
+          <div class="foot-col">
+            <h4>Intelligence</h4>
+            <a href="report-dsiir.html">Q1 2026 dashboard</a>
+            <a href="report-harare-readiness.html">Harare readiness tool</a>
+            <a href="report-harare-6-scenes.html">Harare in 6 scenes</a>
+            <a href="report-hr-strategy.html">HR data guide</a>
+            <a href="reports.html">All reports</a>
+          </div>
+          <div class="foot-col">
+            <h4>Company</h4>
+            <a href="about.html">About RSI</a>
+            <a href="about.html#founder">The founder</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://payhip.com/RetelaBizSchool/collection/all" target="_blank" rel="noopener">Business School</a>
+          </div>
+          <div class="foot-col">
+            <h4>Connect</h4>
+            <a href="https://www.linkedin.com/company/75006178/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://substack.com/@businessadvisewithretela" target="_blank" rel="noopener">Substack</a>
+            <a href="https://www.tiktok.com/@retelastrategicintel" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://x.com/retelastrategic" target="_blank" rel="noopener">X</a>
+          </div>
+        </div>
+        <div class="foot-word" aria-hidden="true">RETELA</div>
+        <div class="foot-bottom">
+          <span>© 2026 Retela Strategic Intelligence · retelazw@gmail.com · +263715026323</span>
+          <span>Harare · Zimbabwe · 17.8252° S, 31.0335° E</span>
+          <span>Readiness / v.2</span>
+        </div>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<!-- GLOSSARY -->
+<div class="modal" id="gloss" aria-hidden="true">
+  <div class="modal-veil" data-gclose></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="glossTitle">
+    <button class="modal-x" type="button" data-gclose aria-label="Close glossary">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <div class="m-kick" style="--dc:#E8A21A"><i></i>Glossary · 13 terms</div>
+    <h2 id="glossTitle">Plain language,<br>no exceptions.</h2>
+    <div class="gloss-list" id="glossList"></div>
+  </div>
+</div>
+
+<!-- TOUR -->
+<div class="tour" id="tour" role="dialog" aria-modal="false" aria-labelledby="tourTitle" aria-hidden="true">
+  <div class="tour-top">
+    <span class="tour-step" id="tourStep">Step 01 / 08</span>
+    <button class="tour-x" type="button" id="tourClose" aria-label="Close tour">✕</button>
+  </div>
+  <h4 id="tourTitle">—</h4>
+  <p id="tourText">—</p>
+  <div class="tour-foot">
+    <div class="tour-dots" id="tourDots"></div>
+    <div class="tour-btns">
+      <button type="button" id="tourBack">Back</button>
+      <button type="button" class="next" id="tourNext">Next →</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  <span>Back to top</span>
+</button>
+
+<script src="assets/js/site.js"></script>
+<script>
+(function(){
+  'use strict';
+
+  var $ = function(s){return document.querySelector(s)};
+  var money = function(n){
+    var neg = n < 0, v = Math.abs(Math.round(n));
+    var s = v >= 1000000 ? (v/1000000).toFixed(1)+'m' : v.toLocaleString('en-US');
+    return (neg?'−$':'$') + s;
+  };
+  var pct = function(n){ return (n*100).toFixed(1).replace('.0','') + '%'; };
+
+  var defs = {
+    retail:{cycle:45,label:'Retail & FMCG'},
+    services:{cycle:30,label:'Services'},
+    manufacturing:{cycle:75,label:'Manufacturing'}
+  };
+  var scens = {
+    base:{rev:1,mar:1,fix:1,adj:0,label:'Base'},
+    down:{rev:.78,mar:.85,fix:1.04,adj:12,label:'Downside'},
+    up:{rev:1.18,mar:1.06,fix:1.02,adj:-5,label:'Upside'}
+  };
+
+  var state = {type:'retail',capital:25000,revenue:22000,margin:.30,fixed:5200,growth:.12,scen:'base'};
+  var DEFAULTS = JSON.parse(JSON.stringify(state));
+
+  var inputs = {
+    capital:$('#capital'), revenue:$('#revenue'), margin:$('#margin'),
+    fixed:$('#fixed'), growth:$('#growth')
+  };
+
+  function readInputs(){
+    state.capital = +inputs.capital.value;
+    state.revenue = +inputs.revenue.value;
+    state.margin = +inputs.margin.value/100;
+    state.fixed = +inputs.fixed.value;
+    state.growth = +inputs.growth.value/100;
+  }
+
+  function calc(scenKey){
+    var sc = scens[scenKey || state.scen];
+    var rev = state.revenue * sc.rev;
+    var mar = Math.min(0.95, state.margin * sc.mar);
+    var fix = state.fixed * sc.fix;
+    var gp = rev * mar;
+    var op = gp - fix;
+    var nm = rev ? op/rev : 0;
+    var be = mar > 0 ? fix/mar : 0;
+    var burn = op < 0 ? -op : 0;
+    var runway = burn > 0 ? state.capital/burn : null;
+    var roc = state.capital > 0 ? (op*12)/state.capital : 0;
+    var cover = be > 0 ? rev/be : 0;
+    var cc = defs[state.type].cycle + (sc.adj||0);
+
+    var sProfit = clamp(nm/0.25*100);
+    var sRun = runway === null ? 100 : clamp(runway/18*100);
+    var sCover = clamp((cover-0.6)/0.7*100);
+    var sGrowth = clamp((state.growth*100+10)/50*100);
+    var score = Math.round(sProfit*.35 + sRun*.2 + sCover*.25 + sGrowth*.2);
+    if(op < 0) score = Math.min(score, 32);
+    if(runway !== null && runway < 6) score = Math.min(score, 28);
+
+    return {rev:rev,mar:mar,fix:fix,gp:gp,op:op,nm:nm,be:be,burn:burn,runway:runway,roc:roc,cover:cover,cc:cc,score:score};
+  }
+  function clamp(n){return Math.max(0,Math.min(100,n));}
+
+  function setKpi(id, value, cls, chip){
+    var el = document.getElementById(id);
+    el.querySelector('.kv').textContent = value;
+    el.classList.remove('pos','neg','warn');
+    if(cls) el.classList.add(cls);
+    if(chip) el.querySelector('.kc').textContent = chip;
+  }
+
+  function render(){
+    readInputs();
+    $('#capitalOut').textContent = money(state.capital);
+    $('#revenueOut').textContent = money(state.revenue)+'/mo';
+    $('#marginOut').textContent = Math.round(state.margin*100)+'%';
+    $('#fixedOut').textContent = money(state.fixed)+'/mo';
+    $('#growthOut').textContent = Math.round(state.growth*100)+'%/yr';
+
+    Object.keys(inputs).forEach(function(k){
+      var el = inputs[k];
+      var p = (el.value-el.min)/(el.max-el.min)*100;
+      el.style.setProperty('--pct', p+'%');
+    });
+
+    var r = calc();
+    var rBase = calc('base');
+
+    setKpi('k-gp', money(r.gp), '', 'Revenue − direct cost');
+    setKpi('k-op', money(r.op), r.op>=0?'pos':'neg', r.op>=0?'After fixed costs':'Monthly burn');
+    setKpi('k-nm', pct(r.nm), r.nm>=0.1?'pos':(r.nm<0?'neg':'warn'), 'Operating profit ÷ revenue');
+    setKpi('k-be', money(r.be), '', r.rev>=r.be?'Covered':'Not yet covered');
+    setKpi('k-run', r.runway===null?'n/a':Math.floor(r.runway)+' mo', r.runway===null?'pos':(r.runway<6?'neg':(r.runway<12?'warn':'')), r.runway===null?'Cash-generative':'At current burn');
+    setKpi('k-cc', r.cc+' days', r.cc>60?'warn':'', 'Cash out to cash in');
+    setKpi('k-roc', Math.round(r.roc*100)+'%', r.roc>=0.2?'pos':(r.roc<0?'neg':'warn'), 'Annual profit ÷ capital');
+
+    var band = r.score>=70?'Resilient':(r.score>=40?'Watch':'Fragile');
+    setKpi('k-res', r.score, r.score>=70?'pos':(r.score<40?'neg':'warn'), band);
+    var lo = document.getElementById('liveOp'), ls = document.getElementById('liveScore');
+    lo.textContent = money(r.op);
+    lo.style.color = r.op>=0?'#5ACFC4':'#FF8A73';
+    ls.textContent = r.score+' · '+band;
+    ls.style.color = r.score>=70?'#5ACFC4':(r.score<40?'#FF8A73':'#F2B92B');
+    document.getElementById('k-res').querySelector('.kv').style.color = r.score>=67?'#5ACFC4':(r.score<34?'#FF8A73':'#F2B92B');
+
+    renderChart();
+    renderVerdict(r, rBase);
+    renderSens();
+    $('#vScen').textContent = scens[state.scen].label + ' case';
+    $('#scenOut').textContent = scens[state.scen].label;
+  }
+
+  function renderVerdict(r, base){
+    var t = '';
+    if(r.op < 0){
+      t = 'At these inputs the business is burning <b>'+money(r.burn)+'</b> a month. Break-even needs <b>'+money(r.be)+'</b> in monthly revenue — '+money(Math.max(0,r.be-r.rev))+' more than today. With '+money(state.capital)+' in cash, that is roughly <b>'+Math.floor(r.runway)+' months</b> to fix the model before the money runs out.';
+    } else {
+      t = 'The business earns <b>'+money(r.op)+'</b> a month at a <b>'+pct(r.nm)+'</b> net margin, clearing break-even by '+Math.round((r.cover-1)*100)+'%. Annual operating profit of '+money(r.op*12)+' is a <b>'+Math.round(r.roc*100)+'%</b> return on '+money(state.capital)+' of capital.';
+    }
+    if(state.scen==='down') t += ' In the Downside, revenue falls 22% and margin compresses — this is the case to plan against, not the one to hope past.';
+    if(state.scen==='up') t += ' The Upside assumes revenue grows 18% and margin improves; treat it as a test of capacity, not a promise.';
+    if(state.scen==='base') t += ' The Base case holds today\'s trading pattern; it is the least interesting of the three.';
+
+    var constraint = r.nm < 0.08 ? 'Margin' : (r.cover < 1.15 ? 'Volume' : (r.cc > 60 ? 'Cash cycle' : 'Growth capacity'));
+    $('#vText').innerHTML = t;
+    $('#vCover').textContent = Math.round((r.cover-1)*100)+'%';
+    $('#vAnnual').textContent = money(r.op*12);
+    $('#vConstraint').textContent = constraint;
+  }
+
+  function renderSens(){
+    var base = calc();
+    var m = calc(); m.mar = Math.min(0.95, base.mar + 0.05); m.gp = m.rev*m.mar; m.op = m.gp-m.fix;
+    var rev = calc(); rev.rev = base.rev*1.1; rev.gp = rev.rev*rev.mar; rev.op = rev.gp-rev.fix;
+    var fix = calc(); fix.fix = base.fix*0.9; fix.op = fix.gp-fix.fix;
+    $('#sensMargin').textContent = (m.op-base.op>=0?'+':'') + money(m.op-base.op)+' / mo';
+    $('#sensRevenue').textContent = (rev.op-base.op>=0?'+':'') + money(rev.op-base.op)+' / mo';
+    $('#sensFixed').textContent = (fix.op-base.op>=0?'+':'') + money(fix.op-base.op)+' / mo';
+  }
+
+  function series(scenKey){
+    var sc = scens[scenKey];
+    var pts = [], cash = state.capital;
+    var g = Math.pow(1+state.growth, 1/12);
+    for(var m=0;m<=12;m++){
+      if(m>0){
+        var rev = state.revenue * Math.pow(g,m) * sc.rev;
+        var op = rev * Math.min(0.95,state.margin*sc.mar) - state.fixed*sc.fix;
+        cash += op;
+      }
+      pts.push(cash);
+    }
+    return pts;
+  }
+
+  function renderChart(){
+    var svg = document.getElementById('cashChart');
+    var box = svg.getBoundingClientRect();
+    var W = Math.max(320, Math.round(box.width || 640));
+    var H = Math.max(170, Math.round(box.height || 240));
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);
+    svg.removeAttribute('preserveAspectRatio');
+    var L=52,R=14,T=12,B=24;
+    var all = series('base').concat(series('down'), series('up'));
+    var max = Math.max.apply(null, all.concat([state.capital*1.1]));
+    var min = Math.min.apply(null, all.concat([0]));
+    var pad = (max-min)*0.08 || 1;
+    min -= pad; max += pad;
+    var x = function(i){return L + i*(W-L-R)/12};
+    var y = function(v){return T + (max-v)/(max-min)*(H-T-B)};
+
+    var out = '';
+    // grid + y labels
+    for(var i=0;i<4;i++){
+      var v = min + (max-min)*i/3, yy = y(v);
+      out += '<line x1="'+L+'" y1="'+yy+'" x2="'+(W-R)+'" y2="'+yy+'" stroke="rgba(245,241,232,.08)" stroke-width="1"/>';
+      out += '<text x="'+(L-8)+'" y="'+(yy+3)+'" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="7" fill="#7E858E">'+money(v)+'</text>';
+    }
+    if(min < 0 && max > 0){
+      out += '<line x1="'+L+'" y1="'+y(0)+'" x2="'+(W-R)+'" y2="'+y(0)+'" stroke="rgba(226,96,74,.5)" stroke-dasharray="4 4" stroke-width="1"/>';
+    }
+    [['base','#E8A21A',2.6],['down','#E2604A',1.6],['up','#2FB6A8',1.6]].forEach(function(s){
+      var pts = series(s[0]);
+      var d = pts.map(function(v,i){return (i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)}).join(' ');
+      out += '<path d="'+d+'" fill="none" stroke="'+s[1]+'" stroke-width="'+(state.scen===s[0]?3:1.8)+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+(state.scen===s[0]?1:.55)+'"/>';
+      var last = pts[pts.length-1];
+      out += '<circle cx="'+x(12)+'" cy="'+y(last)+'" r="'+(state.scen===s[0]?3.2:2.2)+'" fill="'+s[1]+'"/>';
+    });
+    // x labels
+    for(var m=0;m<=12;m+=3){
+      out += '<text x="'+x(m)+'" y="'+(H-6)+'" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7" fill="#6C737C">'+(m===0?'NOW':'M'+m)+'</text>';
+    }
+    svg.innerHTML = out;
+  }
+
+  /* events */
+  Object.keys(inputs).forEach(function(k){
+    inputs[k].addEventListener('input', render);
+  });
+  document.querySelectorAll('[data-set]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.getAttribute('data-set'), v = b.getAttribute('data-val');
+      inputs[k].value = v;
+      render();
+    });
+  });
+  document.querySelectorAll('#typeSeg button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('#typeSeg button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); state.type = b.getAttribute('data-type'); render();
+    });
+  });
+  document.querySelectorAll('#scenSeg button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('#scenSeg button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); state.scen = b.getAttribute('data-scen'); render();
+    });
+  });
+
+  function reset(){
+    inputs.capital.value = DEFAULTS.capital; inputs.revenue.value = DEFAULTS.revenue;
+    inputs.margin.value = DEFAULTS.margin*100; inputs.fixed.value = DEFAULTS.fixed; inputs.growth.value = DEFAULTS.growth*100;
+    state.type='retail'; state.scen='base';
+    document.querySelectorAll('#typeSeg button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-type')==='retail')});
+    document.querySelectorAll('#scenSeg button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-scen')==='base')});
+    render();
+  }
+  document.getElementById('resetBtn').addEventListener('click', reset);
+
+  /* CSV */
+  function csv(){
+    var r = calc();
+    var rows = [
+      ['Retela Harare readiness model',''],
+      ['Generated', new Date().toISOString().slice(0,10)],
+      ['Business type', defs[state.type].label],
+      ['Scenario', scens[state.scen].label],
+      ['',''],
+      ['Input','Value'],
+      ['Startup capital (USD)', state.capital],
+      ['Monthly revenue (USD)', state.revenue],
+      ['Gross margin (%)', Math.round(state.margin*100)],
+      ['Monthly fixed costs (USD)', state.fixed],
+      ['Annual growth (%)', Math.round(state.growth*100)],
+      ['',''],
+      ['KPI','Value'],
+      ['Gross profit / month (USD)', Math.round(r.gp)],
+      ['Operating profit / month (USD)', Math.round(r.op)],
+      ['Net margin (%)', (r.nm*100).toFixed(1)],
+      ['Break-even revenue (USD)', Math.round(r.be)],
+      ['Runway (months)', r.runway===null?'cash-generative':Math.floor(r.runway)],
+      ['Cash cycle (days)', r.cc],
+      ['Return on capital (%)', (r.roc*100).toFixed(1)],
+      ['Resilience score (0-100)', r.score]
+    ];
+    var text = rows.map(function(x){return x.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');
+    var blob = new Blob([text], {type:'text/csv;charset=utf-8'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'retela-harare-readiness.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href)}, 1500);
+  }
+  document.getElementById('dlCsv').addEventListener('click', csv);
+  document.getElementById('dlCsv2').addEventListener('click', csv);
+
+  document.getElementById('askBtn').addEventListener('click', function(){
+    var r = calc();
+    var body = 'Business type: '+defs[state.type].label+'%0D%0A'
+      +'Capital: '+money(state.capital)+'%0D%0A Revenue: '+money(state.revenue)+'/mo%0D%0A'
+      +'Gross margin: '+Math.round(state.margin*100)+'%25%0D%0A Fixed costs: '+money(state.fixed)+'/mo%0D%0A'
+      +'Growth: '+Math.round(state.growth*100)+'%25%0D%0A Scenario: '+scens[state.scen].label+'%0D%0A'
+      +'Resilience score: '+r.score+'/100';
+    location.href = 'mailto:retelazw@gmail.com?subject=Discuss%20my%20readiness%20numbers&body='+body;
+  });
+
+  /* glossary */
+  var TERMS = [
+    ['grossmargin','Gross margin','Revenue minus the direct cost of goods or services, expressed as a percentage of revenue. It tells you how much each dollar of sales contributes before overheads.'],
+    ['grossprofit','Gross profit','Revenue minus direct costs — stock, materials, delivery, contractor time. The money available to carry fixed costs.'],
+    ['fixed','Fixed costs','Rent, salaries, subscriptions, licences and other costs that do not move with monthly sales. They set the height of the break-even bar.'],
+    ['op','Operating profit','Gross profit minus fixed costs. The money the business makes before tax, financing and depreciation. Negative means the month is being funded from cash reserves.'],
+    ['netmargin','Net margin','Operating profit as a percentage of revenue. A 10% net margin means 10 cents of every sales dollar survives the cost base.'],
+    ['breakeven','Break-even revenue','The monthly sales needed for operating profit to be exactly zero. Below it, the business is eating cash; above it, it is generating.'],
+    ['runway','Runway','Months of cash remaining if current trading continues. Only meaningful when the business is burning cash; a cash-generative business has no finite runway.'],
+    ['cashcycle','Cash conversion cycle','Days between paying for stock or inputs and collecting from customers. Long cycles need more working capital for the same sales.'],
+    ['roc','Return on capital','Annual operating profit divided by the capital invested. It answers a different question from margin: how hard is the money working?'],
+    ['down','Downside scenario','Revenue falls about 22%, gross margin compresses 15% and fixed costs creep up 4%. The case to plan against.'],
+    ['up','Upside scenario','Revenue grows about 18%, margin improves 6% and fixed costs rise 2%. A test of capacity, not a promise.'],
+    ['resilience','Resilience score','A 0–100 composite of profitability, runway, break-even cover and growth. 70+ is resilient, 40–69 is watch, below 40 is fragile.'],
+    ['growth','Annual growth rate','Expected revenue growth over a year, applied monthly in the projection. Negative growth is allowed — and often useful.']
+  ];
+  var glossList = document.getElementById('glossList');
+  glossList.innerHTML = TERMS.map(function(t,i){
+    return '<details id="term-'+t[0]+'"><summary>'+t[1]+' <span>'+(i+1<10?'0':'')+(i+1)+'</span></summary><p>'+t[2]+'</p></details>';
+  }).join('');
+
+  var gloss = document.getElementById('gloss');
+  var lastFocus = null;
+  function openGloss(term){
+    lastFocus = document.activeElement;
+    gloss.classList.add('on'); gloss.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    glossList.querySelectorAll('details').forEach(function(d){d.open=false});
+    var t = term && document.getElementById('term-'+term);
+    if(t){ t.open = true; setTimeout(function(){ t.scrollIntoView({block:'center'}); }, 200); }
+    var x = gloss.querySelector('.modal-x'); if(x) x.focus();
+  }
+  function closeGloss(){
+    gloss.classList.remove('on'); gloss.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(lastFocus) lastFocus.focus();
+  }
+  gloss.addEventListener('click', function(e){ if(e.target.closest('[data-gclose]')) closeGloss(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && gloss.classList.contains('on')) closeGloss(); });
+  document.getElementById('glossOpen').addEventListener('click', function(){openGloss()});
+  document.querySelectorAll('[data-term]').forEach(function(b){
+    b.addEventListener('click', function(){ openGloss(b.getAttribute('data-term')); });
+  });
+
+  /* tour */
+  var STEPS = [
+    {t:'Start with the model', d:'This is a live model, not a forecast. Every input you change recalculates the eight measures and the 12-month cash chart instantly.', el:'.dbanner'},
+    {t:'Pick your business type', d:'Retail, services and manufacturing carry different cash cycles — 45, 30 and 75 days. That single choice changes how much working capital the same sales require.', el:'[data-tour="type"]'},
+    {t:'Set five honest inputs', d:'Capital, monthly revenue, gross margin, fixed costs and growth. Use your real numbers, not the ones you would show a bank.', el:'[data-tour="inputs"]'},
+    {t:'Choose the scenario', d:'Base holds today\'s pattern. Downside cuts revenue 22% and compresses margin. Upside lifts revenue 18%. The Downside is the one to respect.', el:'[data-tour="scenario"]'},
+    {t:'Read the eight KPIs', d:'Gross and operating profit, net margin, break-even, runway, cash cycle, return on capital and a composite resilience score. Amber is watch; coral is fragile.', el:'[data-tour="kpis"]'},
+    {t:'Follow the cash', d:'The chart projects cash for 12 months under all three scenarios. The bold line is the one you selected. Where a line crosses zero is where the decision stops being optional.', el:'[data-tour="chart"]'},
+    {t:'Read the verdict', d:'One paragraph in plain language: what the business earns or burns, how long the cash lasts, and which constraint binds first.', el:'[data-tour="verdict"]'},
+    {t:'Take it further', d:'Download the numbers, test the three sensitivity levers, or send the model to us for a proper build with your real cost base.', el:'[data-tour="actions"]'}
+  ];
+  var ti = 0, tour = document.getElementById('tour'), tourFocus = null;
+
+  function showStep(i){
+    ti = Math.max(0, Math.min(STEPS.length-1, i));
+    var s = STEPS[ti];
+    document.getElementById('tourStep').textContent = 'Step '+String(ti+1).padStart(2,'0')+' / 0'+STEPS.length;
+    document.getElementById('tourTitle').textContent = s.t;
+    document.getElementById('tourText').textContent = s.d;
+    document.getElementById('tourDots').innerHTML = STEPS.map(function(_,k){return '<i class="'+(k===ti?'on':'')+'"></i>'}).join('');
+    document.getElementById('tourBack').style.visibility = ti===0?'hidden':'visible';
+    document.getElementById('tourNext').textContent = ti===STEPS.length-1?'Finish':'Next →';
+    if(tourFocus) tourFocus.classList.remove('tour-focus');
+    var el = document.querySelector(s.el);
+    if(el){
+      tourFocus = el;
+      el.classList.add('tour-focus');
+      var r = el.getBoundingClientRect();
+      var top = r.top + window.pageYOffset - 150;
+      window.scrollTo({top:Math.max(0, top), behavior:'instant'});
+    }
+  }
+  function startTour(){
+    tour.classList.add('on'); tour.setAttribute('aria-hidden','false');
+    document.body.classList.add('tour-open');
+    showStep(0);
+  }
+  function endTour(){
+    tour.classList.remove('on'); tour.setAttribute('aria-hidden','true');
+    document.body.classList.remove('tour-open');
+    if(tourFocus) tourFocus.classList.remove('tour-focus');
+  }
+  document.getElementById('tourStart').addEventListener('click', startTour);
+  document.getElementById('tourStartHero').addEventListener('click', startTour);
+  document.getElementById('tourStartSub').addEventListener('click', startTour);
+  document.getElementById('tourClose').addEventListener('click', endTour);
+  document.getElementById('tourBack').addEventListener('click', function(){ if(ti>0) showStep(ti-1); });
+  document.getElementById('tourNext').addEventListener('click', function(){ if(ti<STEPS.length-1) showStep(ti+1); else endTour(); });
+  document.addEventListener('keydown', function(e){
+    if(!tour.classList.contains('on')) return;
+    if(e.key==='ArrowRight') { if(ti<STEPS.length-1) showStep(ti+1); }
+    if(e.key==='ArrowLeft') { if(ti>0) showStep(ti-1); }
+    if(e.key==='Escape') endTour();
+  });
+
+  /* scrollspy */
+  var spy = document.querySelectorAll('[data-spy]');
+  function spyUpdate(){
+    var cur='model';
+    spy.forEach(function(a){
+      var s=document.getElementById(a.getAttribute('data-spy'));
+      if(s && s.getBoundingClientRect().top<=180) cur=a.getAttribute('data-spy');
+    });
+    spy.forEach(function(a){a.classList.toggle('on',a.getAttribute('data-spy')===cur)});
+  }
+  window.addEventListener('scroll', spyUpdate, {passive:true});
+  spyUpdate();
+
+  render();
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(renderChart, 120); });
+
+  var params = new URLSearchParams(location.search);
+  if(params.get('tour')==='1') setTimeout(startTour, 900);
+})();
+</script>
+</body>
+</html>

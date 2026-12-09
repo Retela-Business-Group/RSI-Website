@@ -1,0 +1,102 @@
+/* ============================================================
+   RETELA — CONTACT PAGE
+   Direct lines, brief form, engagement types.
+   Inherits every token and component from site.css / pages.css.
+   ============================================================ */
+
+/* ---------- direct line strip ---------- */
+.qstrip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.qstrip > div{padding:20px 22px;border-right:1px solid var(--line);min-width:0}
+.qstrip > div:last-child{border-right:0}
+.qstrip span{display:block;font-family:var(--mono);font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist);margin-bottom:9px}
+.qstrip a,.qstrip b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.5vw,21px);line-height:1.2;letter-spacing:-.01em;color:var(--paper);overflow-wrap:anywhere}
+.qstrip a:hover{color:var(--amber)}
+
+/* ---------- brief section ---------- */
+.contact-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,4vw,68px);align-items:start}
+.cside h2{margin-top:16px;font-size:clamp(36px,4.4vw,60px)}
+.cside h2 em{font-style:italic;color:var(--rose-deep)}
+.cside .lead{margin-top:18px;max-width:38ch;font-size:clamp(17px,1.45vw,21px)}
+
+.csteps{list-style:none;margin-top:clamp(24px,3vw,34px);border-top:1px solid var(--ink-line)}
+.csteps li{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--ink-line)}
+.csteps b{font-family:var(--mono);font-size:9px;font-weight:500;letter-spacing:.1em;color:var(--gold-deep);padding-top:3px}
+.csteps strong{display:block;font-size:14.5px;font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+.csteps span{display:block;margin-top:4px;font-size:12.8px;line-height:1.55;color:rgba(7,8,10,.62)}
+
+.cnote{margin-top:20px;padding:14px 16px;border-left:2px solid var(--gold-deep);background:rgba(7,8,10,.035);font-size:12.6px;line-height:1.65;color:rgba(7,8,10,.66)}
+
+.loc{position:relative;overflow:hidden;margin-top:26px;border:1px solid var(--ink-line);border-radius:14px;padding:20px 22px;background:linear-gradient(150deg,#FBF8F0,rgba(245,241,232,.45))}
+.loc-k{display:block;font-family:var(--mono);font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist-2)}
+.loc b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,27px);line-height:1.05;margin-top:7px;position:relative;z-index:1}
+.loc-c{display:block;margin-top:7px;font-family:var(--mono);font-size:8px;letter-spacing:.13em;text-transform:uppercase;color:var(--mist-2);position:relative;z-index:1}
+.loc::after{
+  content:'';position:absolute;right:-46px;top:-52px;width:168px;height:168px;border-radius:50%;
+  border:1px solid rgba(7,8,10,.1);box-shadow:0 0 0 24px rgba(7,8,10,.028),0 0 0 48px rgba(7,8,10,.018);pointer-events:none;
+}
+
+/* ---------- form panel ---------- */
+.cform{
+  border:1px solid var(--ink-line);border-radius:20px;background:#FBF8F0;
+  padding:clamp(22px,2.8vw,34px);box-shadow:0 34px 70px -58px rgba(7,8,10,.55);
+}
+.cform::before{content:'';display:block;height:2px;width:64px;background:var(--spectrum);margin-bottom:20px;border-radius:2px}
+.cf-kick{font-family:var(--mono);font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep)}
+.cform h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.8vw,36px);line-height:1.02;letter-spacing:-.02em;margin-top:10px}
+.cf-sub{font-size:12.4px;line-height:1.6;color:rgba(7,8,10,.55);margin-top:10px;max-width:48ch}
+.cform form{margin-top:22px;display:flex;flex-direction:column;gap:14px}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cf-field label{display:block;font-family:var(--mono);font-size:7.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(7,8,10,.58);margin-bottom:7px}
+.cf-field input,.cf-field textarea,.cf-field select{
+  width:100%;background:#fff;border:1px solid var(--ink-line);border-radius:10px;padding:12px 14px;
+  font-family:var(--sans);font-size:13.5px;line-height:1.5;color:var(--ink);outline:none;
+  transition:border-color .25s,box-shadow .25s;
+}
+.cf-field input::placeholder,.cf-field textarea::placeholder{color:rgba(7,8,10,.34)}
+.cf-field input:focus,.cf-field textarea:focus,.cf-field select:focus{border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(126,83,9,.1)}
+.cf-field textarea{resize:vertical;min-height:118px}
+.cf-select{position:relative}
+.cf-select select{appearance:none;cursor:pointer;padding-right:40px}
+.cf-select svg{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:rgba(7,8,10,.48);pointer-events:none}
+.cf-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+.cf-alt{font-size:12px;color:rgba(7,8,10,.55)}
+.cf-alt a{color:var(--gold-deep);border-bottom:1px solid rgba(126,83,9,.32)}
+.cf-alt a:hover{border-color:var(--gold-deep)}
+.form-status{font-size:12px;line-height:1.55;color:rgba(7,8,10,.6)}
+.form-status.is-error{color:var(--rose-deep)}
+.form-status.is-ok{color:#076B6B}
+
+/* ---------- engagement types ---------- */
+.engage-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.engage{
+  display:flex;flex-direction:column;gap:9px;border:1px solid var(--line);border-top:2px solid var(--dc,var(--amber));
+  border-radius:0 0 16px 16px;padding:22px;
+  background:linear-gradient(160deg,rgba(245,241,232,.035),rgba(245,241,232,.006));
+}
+.engage .en{font-family:var(--mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--dc,var(--amber))}
+.engage h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.1vw,26px);line-height:1.05;letter-spacing:-.015em;margin-top:2px}
+.engage p{font-size:13px;line-height:1.6;color:var(--dim)}
+.engage .em{margin-top:auto;padding-top:14px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:8.6px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist);line-height:1.7}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){
+  .qstrip{grid-template-columns:1fr 1fr}
+  .qstrip > div:nth-child(2n){border-right:0}
+  .qstrip > div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .contact-grid{grid-template-columns:1fr}
+  .cform{max-width:720px}
+  .loc{max-width:520px}
+  .cside h2{font-size:clamp(34px,7vw,52px)}
+  .cside .lead{max-width:52ch}
+  .engage-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .qstrip{grid-template-columns:1fr}
+  .qstrip > div{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}
+  .qstrip > div:last-child{border-bottom:0}
+  .cf-row{grid-template-columns:1fr}
+  .engage-grid{grid-template-columns:1fr}
+  .cform{padding:20px 18px}
+  .cf-actions .btn{width:100%}
+  .cf-alt{display:block;width:100%}
+}
