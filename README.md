@@ -4,27 +4,6 @@ An eight-page static website for Retela Strategic Intelligence, the intelligence
 
 **Clarity is the North Star.** Every page is designed to be read in one pass: large serif statements, plain-language explanations, and data that shows its working.
 
----
-
-## Open it
-
-1. Unzip the folder.
-2. Open `index.html` in a browser.
-3. For the best experience (and so relative paths and anchor links behave exactly as intended), serve it locally:
-
-```bash
-cd retela-site
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-No build step, no framework, no install. The site is plain HTML, CSS and JavaScript.
-
-**Network note:** the pages load Instrument Serif, DM Sans and IBM Plex Mono from Google Fonts. Offline, the site still works but falls back to Georgia / system sans / monospace. Everything else is local.
-
----
-
 ## Pages
 
 | File | Purpose |
